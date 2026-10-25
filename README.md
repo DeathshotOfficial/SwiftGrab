@@ -7,7 +7,35 @@ Files, videos and torrents, grabbed at full speed, straight from your browser.
 
 [**⬇ Download for Windows**](https://github.com/DeathshotOfficial/SwiftGrab/releases/latest)
 
+<br><br>
+
+<img src="screenshots/01-all-in-one-overview.jpg" alt="SwiftGrab - The All-In-One Download Manager" width="900">
+
 </div>
+
+---
+
+## Features & Highlights
+
+### ⚡ High-Speed Multi-Threaded Downloads
+SwiftGrab splits files into parallel range streams for maximum bandwidth throughput. Pause and resume anytime, manage active queues, and categorize downloads automatically.
+
+<img src="screenshots/02-fast-download-manager.jpg" alt="SwiftGrab Desktop Dashboard" width="900">
+
+### 🌐 Smart Browser Extension & Media Grabber
+Integrated browser extension for Chrome, Edge, Brave, and Firefox. Hover over videos for instant 1-click downloads or open the extension popup to detect and extract media from any webpage.
+
+<img src="screenshots/03-smart-extension-grabber.jpg" alt="SwiftGrab Browser Extension & Media Grabber" width="900">
+
+### 🧲 Built-in BitTorrent & Magnet Support
+Download torrents and magnet links directly within SwiftGrab. Features multi-peer optimization, per-file selection, detailed swarm stats, and seeding controls.
+
+<img src="screenshots/04-torrent-magnet-support.jpg" alt="SwiftGrab BitTorrent & Magnet Downloads" width="900">
+
+### 🎨 10+ Animated & Vibrant Themes
+Customize your workspace with over 10 unique themes—including animated canvas simulations (Aurora, Cyberpunk Neon, Emerald Forest, Obsidian OLED, and Frost Light).
+
+<img src="screenshots/05-animated-themes.jpg" alt="SwiftGrab Themes and Appearance" width="900">
 
 ---
 
