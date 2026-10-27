@@ -70,7 +70,7 @@ The extension connects your browser to SwiftGrab. Install the app first.
 
 | Browser | How |
 |---|---|
-| **Firefox** | Get it from Firefox Add-ons *(coming soon, in review)* |
+| **Firefox** | [**Get it from Firefox Add-ons**](https://addons.mozilla.org/firefox/addon/swiftgrab-download-manager/), then click **Add to Firefox** |
 | **Microsoft Edge, Chrome, Brave, Opera and other Chromium browsers** | Load it from your PC, see below |
 
 **Edge / Chrome / Brave, step by step**
