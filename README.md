@@ -20,7 +20,7 @@ Files, videos and torrents, grabbed at full speed, straight from your browser.
 ### ⚡ High-Speed Multi-Threaded Downloads
 SwiftGrab splits files into parallel range streams for maximum bandwidth throughput. Pause and resume anytime, manage active queues, and categorize downloads automatically.
 
-<img src="screenshots/02-download-details.jpg" alt="Speed graph and file parts for one download" width="900">
+<img src="screenshots/02-add-download.jpg" alt="Adding a download and choosing how many parts to use" width="900">
 
 ### 🌐 Smart Browser Extension & Media Grabber
 Integrated browser extension for Chrome, Edge, Brave, and Firefox. Hover over videos for instant 1-click downloads or open the extension popup to detect and extract media from any webpage.
