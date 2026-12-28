@@ -5,7 +5,7 @@
 **A fast, free download manager for Windows.**
 Files, videos and torrents, grabbed at full speed, straight from your browser.
 
-[**⬇ Download for Windows**](https://github.com/DeathshotOfficial/SwiftGrab/releases/latest)
+[**⬇ Download for Windows**](https://github.com/DeathshotOfficial/SwiftGrab/releases/latest) · [**Website**](https://deathshotofficial.github.io/SwiftGrab/)
 
 <br><br>
 
